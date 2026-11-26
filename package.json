@@ -1,0 +1,1 @@
+{"description":"The funniest one line a talking elevator could say, written in the elevator's own voice.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"what-the-elevator-would-say","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
